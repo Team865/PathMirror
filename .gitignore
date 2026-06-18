@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.spec
+.python-version
+
+# Virtual environments
+.venv
+
+.vscode
+deploy
